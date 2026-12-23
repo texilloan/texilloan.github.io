@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI短剧_AI短剧制作平台_AI短剧创作工具</title>
+<meta name="description" content="AI短剧一站式创作平台，提供AI短剧剧本生成、分镜设计、数字人配音与批量出片能力，助力团队高效生产短剧内容。">
+<meta name="keywords" content="AI短剧,AI短剧制作,AI短剧平台,AI短剧工具,短剧创作">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.aiduanju.example/">
+<meta property="og:title" content="AI短剧_AI短剧制作平台_AI短剧创作工具">
+<meta property="og:description" content="AI短剧一站式创作平台，覆盖剧本、分镜、配音、出片全流程。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"WebSite","@id":"https://www.aiduanju.example/#website","url":"https://www.aiduanju.example/","name":"AI短剧","inLanguage":"zh-CN","description":"AI短剧一站式创作平台，提供剧本生成、分镜设计、数字人配音与批量出片能力。"},
+    {"@type":"Organization","@id":"https://www.aiduanju.example/#org","name":"AI短剧","url":"https://www.aiduanju.example/","logo":"https://www.aiduanju.example/logo.png","contactPoint":{"@type":"ContactPoint","contactType":"客户服务","email":"hello@aiduanju.example","availableLanguage":"zh-CN"}},
+    {"@type":"FAQPage","@id":"https://www.aiduanju.example/#faq","mainEntity":[
+      {"@type":"Question","name":"AI短剧创作需要视频基础吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。AI短剧工作台把剧本、分镜、配音、剪辑串成一条流水线，创作者只需描述故事设定，其余环节可按模板生成后再微调。"}},
+      {"@type":"Question","name":"AI短剧作品可以商用吗？","acceptedAnswer":{"@type":"Answer","text":"平台标准授权支持在常规渠道商用发布，涉及品牌定制与屏幕投放的可升级为定制授权方案。"}},
+      {"@type":"Question","name":"AI短剧的生成速度如何？","acceptedAnswer":{"@type":"Answer","text":"3分钟样片平均8至15分钟生成，长剧集采用队列式批量渲染，通常24小时内交付完整片。"}}
+    ]}
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#3b2fd6;
+  --brand-2:#7b4dff;
+  --brand-soft:#ece9ff;
+  --accent:#ff5a6e;
+  --ink:#14162b;
+  --ink-2:#3c4159;
+  --muted:#6c7290;
+  --line:#e2e4f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(28,32,80,.08);
+  --shadow-lg:0 20px 50px rgba(28,32,80,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{padding:0;margin:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-soft);padding:.35rem .8rem;border-radius:999px;
+  font-weight:700;margin-bottom:.9rem;
+}
+.lead{color:var(--muted);max-width:62ch}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.8rem 0}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.02em;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;
+}
+.logo span{font-size:.7rem;display:block;font-weight:500;color:var(--muted);
+  background:none;-webkit-text-fill-color:var(--muted);letter-spacing:.1em}
+.nav-wrap{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.main-nav ul{display:flex;gap:.2rem}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);outline:none}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:180px;padding:.5rem .8rem .5rem 2rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,47,214,.14)}
+.search-box .ico{position:absolute;left:.7rem;font-size:.85rem;color:var(--muted);pointer-events:none}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:1.2rem;align-items:center;justify-content:center;
+}
+.search-result-hint{
+  font-size:.85rem;color:var(--brand);margin:.4rem 0 0;min-height:1.2em;
+}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 85% -10%,rgba(123,77,255,.28),transparent 60%),
+             radial-gradient(900px 420px at 5% 10%,rgba(59,47,214,.20),transparent 60%),
+             linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:clamp(2rem,5vw,3.6rem) 0}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-.01em}
+.hero h1 em{
+  font-style:normal;color:#fff;background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  padding:0 .3em;border-radius:.2em;display:inline-block;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(59,47,214,.35);outline-offset:2px}
+.hero-visual{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);background:#fff;position:relative;
+}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(20,22,43,.82);color:#fff;
+  padding:.55rem .9rem;border-radius:12px;font-size:.82rem;backdrop-filter:blur(6px);
+}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--line)}
+.hero-stats div{min-width:100px}
+.hero-stats strong{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+
+/* ===== Filter chips ===== */
+.chip-row{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 1.8rem}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-2);font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+
+/* ===== Grid cards ===== */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#d3d0ff}
+.card:focus-within{border-color:var(--brand)}
+.card-icon{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.3rem;
+  background:var(--brand-soft);color:var(--brand);margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--muted);font-size:.93rem;margin:0}
+.tag{
+  display:inline-block;font-size:.75rem;padding:.2rem .6rem;border-radius:8px;
+  background:#f0f1fa;color:var(--ink-2);margin:.5rem .35rem 0 0;font-weight:600;
+}
+
+/* ===== Course / project cards ===== */
+.work-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.work-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.work-card:hover img{transform:scale(1.05)}
+.work-body{padding:1.1rem 1.1rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.work-body h3{font-size:1.08rem;margin-bottom:.35rem}
+.work-body .meta{font-size:.82rem;color:var(--muted);margin-bottom:.7rem}
+.work-body p{font-size:.9rem;color:var(--muted);flex:1}
+.card-actions{display:flex;gap:.5rem;margin-top:1rem;flex-wrap:wrap}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.3rem;padding:.4rem .8rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.82rem;font-weight:600;color:var(--ink-2);
+  background:#fff;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+.mini-btn:focus-visible{outline:3px solid rgba(59,47,214,.3);outline-offset:2px}
+
+/* ===== Steps ===== */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.2rem 1.2rem;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-.9rem;left:1.2rem;font-size:1.4rem;font-weight:800;
+  color:#fff;background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  width:3rem;height:2rem;border-radius:10px;display:grid;place-items:center;font-size:.95rem;
+}
+.step h3{font-size:1.05rem;margin-bottom:.4rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* ===== Explain block ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.plan-list li{
+  padding:.6rem 0 .6rem 1.8rem;position:relative;color:var(--ink-2);font-size:.95rem;
+  border-bottom:1px dashed var(--line);
+}
+.plan-list li:last-child{border-bottom:none}
+.plan-list li::before{
+  content:"✓";position:absolute;left:0;top:.55rem;color:var(--brand);font-weight:800;
+}
+
+/* ===== News timeline ===== */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);margin-top:1rem}
+.timeline li{position:relative;padding:0 0 1.6rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-2.1rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline time{font-size:.82rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.timeline h3{font-size:1.02rem;margin:.25rem 0 .3rem}
+.timeline p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* ===== FAQ ===== */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1.05rem 1.2rem;font-weight:700;font-size:1rem;text-align:left;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:3px solid rgba(59,47,214,.3);outline-offset:-3px}
+.faq-q .plus{transition:transform .25s;color:var(--brand);font-size:1.2rem;flex-shrink:0}
+.faq-item[open] .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.93rem;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* ===== Contact / CTA ===== */
+.cta{
+  background:linear-gradient(120deg,#2a2166,#5c39e0 55%,#8a4dff);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta::after{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.28),transparent 70%);right:-90px;top:-90px;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.85)}
+.cta .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand)}
+.cta-form{position:relative;z-index:2;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:1.2rem;backdrop-filter:blur(8px)}
+.cta-form label{display:block;font-size:.82rem;margin:.6rem 0 .25rem;color:rgba(255,255,255,.9)}
+.cta-form input,.cta-form select{
+  width:100%;padding:.65rem .8rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.95);color:var(--ink);font-size:.92rem;
+}
+.cta-form input:focus,.cta-form select:focus{outline:3px solid rgba(255,255,255,.5);outline-offset:1px}
+.cta-form .submit-row{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.form-msg{font-size:.85rem;margin:.7rem 0 0;min-height:1.2em;color:#ffe9a8;font-weight:600}
+
+/* ===== Footer ===== */
+.site-footer{background:#12142a;color:#c6cae3;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer a{color:#c6cae3;font-size:.9rem;transition:color .18s}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff}
+.site-footer li{margin-bottom:.5rem}
+.site-footer .logo{color:#fff;-webkit-text-fill-color:#fff;background:none;margin-bottom:.8rem}
+.site-footer p{font-size:.88rem;color:#9aa0c0}
+.footer-bottom{margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8a90b4}
+
+/* ===== Toast & Modal ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  z-index:200;transition:all .3s;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;
+  display:grid;place-items:center;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:90;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{transform:translateY(-3px)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(16,18,40,.55);display:none;place-items:center;z-index:300;
+  padding:1rem;backdrop-filter:blur(4px);
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg);
+  max-height:86vh;overflow:auto;animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.92rem;color:var(--muted)}
+.modal .close-row{display:flex;justify-content:flex-end;margin-top:1rem}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;margin-left:auto}
+  .nav-wrap{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.8rem 4vw 1.1rem;gap:.8rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav-wrap.open{display:flex}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem;border-radius:10px}
+  .search-box input{width:100%}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="AI短剧 首页">AI短剧<span>AI DRAMA STUDIO</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navWrap">☰</button>
+    <div class="nav-wrap" id="navWrap">
+      <nav class="main-nav" aria-label="主导航">
+        <ul>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#process">创作流程</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#start">开始创作</a></li>
+        </ul>
+      </nav>
+      <div class="search-box">
+        <span class="ico" aria-hidden="true">🔍</span>
+        <input type="search" id="siteSearch" placeholder="搜索 AI短剧 方案" aria-label="站内搜索">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">AI 影像创作平台</span>
+        <h1>用<em>AI短剧</em>把好故事拍成片</h1>
+        <p class="lead">从一句话设定到可发布的成片，AI短剧工作台把剧本、分镜、角色、配音、剪辑串成一条顺畅的流水线。创作者不必再为场地、演员和器材排期发愁，把精力留给叙事节奏与情绪设计，让每一集都能在开场十五秒内抓住观众。</p>
+        <div class="hero-actions">
+          <a href="#start" class="btn btn-primary">免费体验 AI短剧</a>
+          <a href="#works" class="btn btn-ghost">查看作品案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>48,000+</strong><span>创作者在平台持续创作</span></div>
+          <div><strong>15 分钟</strong><span>单集样片平均生成时长</span></div>
+          <div><strong>60+</strong><span>可复用题材模板</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=1200&q=80" alt="创作者在监视器前审看 AI短剧 分镜画面与成片剪辑时间线" width="1200" height="825" loading="eager">
+        <figcaption class="hero-badge">AI短剧 分镜预览 · 实时可调整</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <span class="eyebrow">核心能力</span>
+      <h2>AI短剧 创作平台能做什么</h2>
+      <p class="lead">AI短剧并非单点工具的堆叠，而是围绕“连贯叙事”设计的完整链路。下面六项能力覆盖从选题到交付的关键环节，团队可在同一项目空间内协作、留痕与版本回溯。</p>
+
+      <div class="grid grid-3" style="margin-top:1.8rem">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📝</div>
+          <h3>剧本智能生成</h3>
+          <p>输入题材、人物关系与冲突强度，自动产出多集大纲与分集剧本，支持台词口语化改写、爽点密度调节与结尾钩子设计。</p>
+          <span class="tag">多集大纲</span><span class="tag">钩子设计</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🎬</div>
+          <h3>分镜可视化</h3>
+          <p>剧本直出关键帧与镜头运动建议，景别、机位、时长逐卡可编辑。AI短剧 的分镜表能一键导出为拍摄对照或直接进入渲染队列。</p>
+          <span class="tag">关键帧</span><span class="tag">镜头运动</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🧑‍🎤</div>
+          <h3>角色一致性</h3>
+          <p>建立角色资产库，锁定脸型、发型、服装与配饰，跨镜头保持同一个人物形象，避免AI短剧中常见的“换脸”观感。</p>
+          <span class="tag">角色资产</span><span class="tag">形象锁定</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🔊</div>
+          <h3>多语配音与唇形</h3>
+          <p>提供多音色情绪配音与自动唇形同步，支持中英双语及方言风格，让 AI短剧 在海外分发时无需重新录制。</p>
+          <span class="tag">情绪配音</span><span class="tag">唇形同步</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">⏱️</div>
+          <h3>批量渲染出片</h3>
+          <p>队列式渲染支持整季批量提交，后台自动分配算力，夜间提交、次日出片，适合高频更新的连载型 AI短剧 项目。</p>
+          <span class="tag">批量队列</span><span class="tag">后台渲染</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📊</div>
+          <h3>数据回看与迭代</h3>
+          <p>接入各分发渠道的完播率与跳出点数据，自动标注节奏失衡段落，为下一集 AI短剧 的剪辑提供可执行建议。</p>
+          <span class="tag">完播分析</span><span class="tag">版本对比</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section class="section" id="works" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <span class="eyebrow">作品案例</span>
+      <h2>近期上线的 AI短剧 项目</h2>
+      <p class="lead">不同题材的叙事逻辑差异很大，以下是平台团队与创作者合作完成的代表性项目。点击标签可筛选你想了解的题材方向。</p>
+
+      <div class="chip-row" role="group" aria-label="题材筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="都市" aria-pressed="false">都市</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="古装" aria-pressed="false">古装</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+      </div>
+
+      <p class="search-result-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="work-card" data-cat="都市" data-keys="都市 职场 AI短剧 逆袭">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="都市职场题材 AI短剧 中的玻璃幕墙写字楼空镜" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <h3>《晚班电梯》</h3>
+            <div class="meta">都市 · 12 集 · 已完结</div>
+            <p>以写字楼夜间加班为切口，用电梯这一封闭空间承载人物关系的反转。AI短剧 生成阶段重点处理了镜面反射与人物影子的物理一致性。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="218" aria-pressed="false">👍 <span>218</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="悬疑" data-keys="悬疑 推理 AI短剧 反转">
+          <img src="https://images.unsplash.com/photo-1505635552518-3448ff116af3?auto=format&fit=crop&w=800&q=80" alt="悬疑题材 AI短剧 中昏暗走廊与门缝透出的光线" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <h3>《第七把钥匙》</h3>
+            <div class="meta">悬疑 · 8 集 · 更新中</div>
+            <p>七把钥匙对应七段被隐藏的证词，每集结尾揭开一块拼图。AI短剧 分镜表用色温变化提示时间线切换，观众更容易跟上复杂结构。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="164" aria-pressed="false">👍 <span>164</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="古装" data-keys="古装 宫斗 AI短剧 东方美学">
+          <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=800&q=80" alt="古装题材 AI短剧 中的庭院廊檐与灯笼构图" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <h3>《檐下雪》</h3>
+            <div class="meta">古装 · 10 集 · 已完结</div>
+            <p>东方庭院美学与克制的台词留白，讲述一场没有反派的家族分歧。AI短剧 的角色资产库让十几套服饰在跨集出场时保持一致。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="307" aria-pressed="false">👍 <span>307</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="科幻" data-keys="科幻 未来 AI短剧 太空">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=80" alt="科幻题材 AI短剧 中的轨道舱窗与星球弧线" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <h3>《静默轨道》</h3>
+            <div class="meta">科幻 · 6 集 · 已完结</div>
+            <p>太空站失联后的一段独白式求生，几乎全部由单角色完成。AI短剧 的批量渲染让整季在夜间队列中一次性完成输出。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="129" aria-pressed="false">👍 <span>129</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="都市" data-keys="都市 美食 AI短剧 治愈">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="都市美食题材 AI短剧 中热气升腾的餐桌俯拍画面" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <h3>《深夜第二碗》</h3>
+            <div class="meta">都市 · 9 集 · 更新中</div>
+            <p>用一碗面串联的治愈系短剧，每集一位陌生食客。AI短剧 的视频生成配合真实食材素材，降低了食物特写的翻车概率。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="271" aria-pressed="false">👍 <span>271</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="悬疑" data-keys="悬疑 校园 AI短剧 青春">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" alt="悬疑校园题材 AI短剧 中空荡教室与黑板" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <h3>《课间十分钟》</h3>
+            <div class="meta">悬疑 · 7 集 · 已完结</div>
+            <p>把主要情节压缩在课间十分钟的短促节奏里，靠信息密度取胜。AI短剧 的节奏调节功能帮助团队把每集钩子前移到第 8 秒。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="186" aria-pressed="false">👍 <span>186</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section" id="process">
+    <div class="container">
+      <span class="eyebrow">创作流程</span>
+      <h2>四步完成一部 AI短剧</h2>
+      <p class="lead">流程设计的目标是让每个环节的产出都能被下一环节直接消费，减少来回返工。团队可以从任意一步切入，也可以顺序推进。</p>
+      <div class="steps" style="margin-top:2rem">
+        <div class="step">
+          <h3>故事设定</h3>
+          <p>填写题材、主角、核心矛盾与目标受众，AI短剧 引擎会给出三版差异化故事走向，挑选后即可锁定世界观。</p>
+        </div>
+        <div class="step">
+          <h3>剧本与分镜</h3>
+          <p>生成分集剧本并自动拆分镜头，逐卡调整景别、时长与情绪强度，确认后导出结构化的分镜表。</p>
+        </div>
+        <div class="step">
+          <h3>角色与声音</h3>
+          <p>为角色绑定形象资产与音色，设定情绪曲线，系统会在对白密集段落自动调整语速与停顿。</p>
+        </div>
+        <div class="step">
+          <h3>渲染与交付</h3>
+          <p>整季进入渲染队列，输出横屏、竖屏与方形多版本，附带字幕文件与封面候选，直接用于分发。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight / split -->
+  <section class="section" id="insight" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <span class="eyebrow">行业观察</span>
+      <h2>AI短剧 正在改变什么</h2>
+      <div class="split" style="margin-top:1.6rem">
+        <div>
+          <p>过去一年，短剧的生产成本结构发生了明显位移。场地、群演、器材这些传统大头被压缩，取而代之的是策划与叙事的权重上升。当一部 AI短剧 的边际制作成本降低，团队就可以在同一选题上并行测试多个版本，用真实数据决定保留哪一条路线。</p>
+          <p>与之相伴的是审美门槛的提高。观众对画面质感的容忍度并没有因为技术普及而下降，反而更在意人物情绪是否可信、镜头语言是否服务于故事。这意味着 AI短剧 的价值不在“生成得多快”，而在于是否把流程化能力转化为叙事上的从容。</p>
+          <p>在分发层面，横竖屏双版本已成常态。需要重新构图的镜头比例、字幕安全区与开场情绪铺垫时长，都成为前期分镜阶段必须一并考虑的变量。平台把这三项做成默认校验项，团队在导出前就能看到风险提示，避免上线后再返工。</p>
+          <ul class="plan-list" style="margin-top:1rem">
+            <li>单集策划周期由按周计转为按天计，迭代速度显著提升</li>
+            <li>角色资产复用让跨集形象统一，长篇连载成为可能</li>
+            <li>多语配音与字幕联动，出海分发无需二次制作</li>
+            <li>数据回看机制让创作决策从经验判断转向证据驱动</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1000&q=80" alt="团队围坐讨论 AI短剧 分镜脚本与镜头节奏安排" width="1000" height="700" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- News timeline -->
+  <section class="section" id="news">
+    <div class="container">
+      <span class="eyebrow">平台动态</span>
+      <h2>AI短剧 近期资讯</h2>
+      <p class="lead">平台能力与创作者生态的阶段性进展，按时间倒序排列。</p>
+      <ul class="timeline" style="margin-top:1.6rem">
+        <li>
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>角色资产库升级：支持跨项目的形象继承</h3>
+          <p>同一角色可在不同 AI短剧 项目之间继承形象与音色设定，系列化开发与客串剧情的制作效率进一步改善。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>批量渲染队列新增竖屏安全区自动校验</h3>
+          <p>导出前系统会检查关键人物与字幕是否落入安全区，并在分镜表中高亮需要重构图的镜头，减少上线后的返工。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>「AI短剧 创作营」第三期开放报名</h3>
+          <p>面向零基础创作者，共八个单元的实操课程，覆盖选题、剧本、分镜、配音与交付全流程，结业作品可获得平台首页推荐位。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+          <h3>完播数据回看面板上线</h3>
+          <p>接入主要分发渠道的数据回流，自动标注观众集中跳出时间点，并结合分镜表定位到具体镜头，为下一集剪辑提供参考。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container" style="max-width:900px">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于 AI短剧 的常见疑问</h2>
+      <div style="margin-top:1.4rem">
+
+        <details class="faq-item" open>
+          <summary class="faq-q">创作 AI短剧 需要视频制作基础吗？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">不需要专业剪辑或三维基础。工作台把剧本、分镜、配音与剪辑串成一条流水线，创作者给出故事设定后即可按模板生成初稿，再逐项微调。平台还提供一份二十页的操作清单，帮助新手在两小时内完成第一支样片。</div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">AI短剧 生成的作品可以商用发布吗？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">标准授权支持在常规短视频与内容平台商用发布。若涉及品牌定制、线下屏幕投放或长期广告投放，可升级为定制授权方案，团队会协助出具授权说明文件，方便你与客户或平台对接。</div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">每集 AI短剧 生成需要多长时间？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">三分钟左右的单集样片平均在八到十五分钟内生成。整季项目采用队列式批量渲染，夜间提交次日通常可以拿到完整片源与字幕文件。渲染时长会随分辨率与角色数量浮动，界面会给出预估完成时间。</div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">如何保证 AI短剧 中的人物形象前后一致？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">团队角色资产库会锁定脸型、发型、服装与配饰等关键特征，并在生成每个镜头时引用同一份资产。若某镜头出现偏差，可在分镜卡片上单独重绘该镜头，不影响其他内容。系列化项目还能跨项目继承角色设定。</div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">平台支持团队协作与版本管理吗？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">支持。项目空间内可分配编剧、分镜、配音与审片角色，每次修改都会生成可回溯的版本记录，审片意见可以直接批注到具体分镜卡片上，避免在群聊里反复描述镜号。</div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">AI短剧 项目如何导出与分发？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">导出时一次生成横屏、竖屏与方形三个版本，附带 SRT 字幕与封面候选图。可直接下载压缩包，也可通过分发接口推送到已授权的渠道账号，减少手动搬运与二次压制带来的画质损失。</div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="start">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>现在就开始你的第一部 AI短剧</h2>
+          <p>留下联系方式，我们会在一个工作日内提供体验账号与选题建议。你只需要想好一个想讲的故事，剩下的交给流水线。</p>
+          <div class="hero-actions" style="margin-top:1.2rem">
+            <button class="btn btn-ghost" id="copyLinkBtn">复制本页链接</button>
+            <button class="btn btn-ghost" id="shareBtn">分享给同事</button>
+          </div>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="cName">称呼</label>
+          <input type="text" id="cName" name="name" placeholder="请输入你的称呼" required>
+          <label for="cType">想做的题材</label>
+          <select id="cType" name="type">
+            <option value="都市">都市情感</option>
+            <option value="悬疑">悬疑推理</option>
+            <option value="古装">古装东方</option>
+            <option value="科幻">科幻未来</option>
+            <option value="其他">其他方向</option>
+          </select>
+          <label for="cContact">联系方式</label>
+          <input type="text" id="cContact" name="contact" placeholder="手机号或邮箱" required>
+          <div class="submit-row">
+            <button type="submit" class="btn btn-primary">提交申请</button>
+          </div>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo">AI短剧</div>
+        <p>AI短剧 一站式创作平台，围绕连贯叙事设计从剧本到交付的完整链路，服务个人创作者与内容团队。</p>
+      </div>
+      <div>
+        <h3>产品能力</h3>
+        <ul>
+          <li><a href="#features">剧本智能生成</a></li>
+          <li><a href="#features">分镜可视化</a></li>
+          <li><a href="#features">角色一致性</a></li>
+          <li><a href="#features">批量渲染出片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>创作支持</h3>
+        <ul>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#process">创作流程</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@aiduanju.example</li>
+          <li>工作时间：周一至周五 9:30–18:30</li>
+          <li><a href="#start">预约产品演示</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 AI短剧 · 保留所有权利</span>
+      <span>AI短剧 创作平台 · 让好故事更快成片</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享 AI短剧 页面</h3>
+    <p id="modalBody">本页链接已准备好，可发送给同事一起查看作品案例与创作流程。</p>
+    <div class="close-row"><button class="btn btn-primary" id="modalClose">知道了</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navWrap = document.getElementById('navWrap');
+  navToggle.addEventListener('click', function(){
+    var open = navWrap.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navWrap.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navWrap.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Tag filter + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var workGrid = document.getElementById('workGrid');
+  var workCards = Array.prototype.slice.call(workGrid.querySelectorAll('.work-card'));
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    workCards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var keys = (card.getAttribute('data-keys') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var catOk = (activeCat === 'all' || cat === activeCat);
+      var kwOk = (!kw || keys.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(kw){
+      searchHint.textContent = shown > 0
+        ? '找到 ' + shown + ' 个与“' + searchInput.value.trim() + '”相关的 AI短剧 项目'
+        : '没有匹配“' + searchInput.value.trim() + '”的项目，试试“都市”“悬疑”或“科幻”';
+    }else{
+      searchHint.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+    if(searchInput.value.trim().length > 0){
+      document.getElementById('works').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  });
+
+  /* ---------- Like & favorite ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var span = btn.querySelector('span');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        span.textContent = base;
+        toast('已取消点赞');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        span.textContent = base + 1;
+        toast('已为这部 AI短剧 点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        toast('已加入我的 AI短剧 收藏夹');
+      }
+    });
+  });
+
+  /* ---------- Copy link ---------- */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- Share modal ---------- */
+  var modal = document.getElementById('modal');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    document.getElementById('modalTitle').textContent = '分享 AI短剧 页面';
+    document.getElementById('modalBody').textContent = '把本页链接发送给同事，可以直接查看 AI短剧 的作品案例、创作流程与常见问题。';
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) modal.classList.remove('show');
+  });
+
+  /* ---------- CTA form ---------- */
+  var form = document.getElementById('ctaForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var contact = document.getElementById('cContact').value.trim();
+    if(name.length < 1){
+      formMsg.textContent = '请先填写称呼，方便我们称呼你。';
+      document.getElementById('cName').focus();
+      return;
+    }
+    if(contact.length < 5){
+      formMsg.textContent = '请填写有效的联系方式，例如手机号或邮箱。';
+      document.getElementById('cContact').focus();
+      return;
+    }
+    formMsg.textContent = '提交成功！我们会在一个工作日内联系 ' + name + '，并提供 AI短剧 体验账号。';
+    toast('申请已提交，感谢关注 AI短剧');
+    form.reset();
+  });
+
+  /* ---------- Back to top ---------- */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
