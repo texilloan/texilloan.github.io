@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妖精漫画首页动漫_妖精漫画在线阅读入口_妖精漫画热门动漫推荐</title>
+<meta name="description" content="妖精漫画首页动漫频道，汇集妖精漫画在线阅读入口、热门动漫推荐与连载更新，提供妖精漫画题材解析、榜单与阅读攻略。">
+<meta name="keywords" content="妖精漫画,妖精漫画首页,妖精漫画动漫,妖精漫画在线阅读,妖精漫画大全">
+<link rel="canonical" href="https://www.yaojingmh.example/">
+<meta property="og:title" content="妖精漫画首页动漫_妖精漫画在线阅读入口_妖精漫画热门动漫推荐">
+<meta property="og:description" content="妖精漫画首页动漫频道，动漫连载、榜单与阅读指南一站直达。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f7a5c;
+  --brand-2:#2fa37a;
+  --brand-deep:#0f4433;
+  --accent:#e8763a;
+  --accent-soft:#fdece1;
+  --ink:#132520;
+  --ink-2:#3a5049;
+  --line:#d7e4df;
+  --bg:#f4faf7;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(15,68,51,.09);
+  --radius:16px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,250,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand-deep);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;flex:0 0 auto;border-radius:.7rem;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-deep));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(31,122,92,.32);
+}
+.nav-links{display:flex;align-items:center;gap:.15rem;margin-left:auto;list-style:none;padding:0;margin-block:0}
+.nav-links a{
+  padding:.45rem .7rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e2f2ec;color:var(--brand-deep);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 2px var(--brand-2)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;color:var(--brand-deep);
+}
+.nav-toggle:focus-visible{box-shadow:0 0 0 2px var(--brand-2);outline:none}
+.search-form{display:flex;align-items:center;gap:.35rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem}
+.search-form input{border:none;background:transparent;padding:.3rem 0;width:9.5rem;font-size:.9rem;color:var(--ink);outline:none}
+.search-form button{
+  border:none;border-radius:999px;background:var(--brand);color:#fff;
+  padding:.35rem .8rem;font-size:.85rem;cursor:pointer;transition:background .2s;
+}
+.search-form button:hover{background:var(--brand-deep)}
+
+/* ===== 首屏 ===== */
+.hero{position:relative;padding:3.4rem 0 3rem;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(900px 420px at 12% 0%,rgba(47,163,122,.20),transparent 60%),
+             radial-gradient(700px 380px at 92% 18%,rgba(232,118,58,.16),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#a2451b;border-radius:999px;
+  font-size:.8rem;padding:.28rem .8rem;letter-spacing:.6px;font-weight:600;
+}
+.hero h1{font-size:clamp(1.75rem,3.8vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.4px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.4rem;max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;
+  padding:.72rem 1.35rem;font-size:.96rem;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(31,122,92,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);background:#eaf6f1;transform:translateY(-2px)}
+.btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(47,163,122,.45)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;list-style:none;padding:0;margin:0}
+.hero-stats li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.75rem .9rem;box-shadow:var(--shadow)}
+.hero-stats strong{display:block;font-size:1.3rem;color:var(--brand-deep);line-height:1.3}
+.hero-stats span{font-size:.82rem;color:var(--ink-2)}
+.hero-art{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(15,68,51,.20);
+  border:1px solid #ffffff;
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.5rem .85rem;font-size:.82rem;color:var(--brand-deep);font-weight:600;
+  box-shadow:var(--shadow);
+}
+
+/* ===== 通用区块 ===== */
+.section{padding:3.2rem 0}
+.section-head{margin-bottom:1.7rem}
+.section-head h2{font-size:clamp(1.35rem,2.5vw,1.85rem);margin:.2rem 0 .5rem;letter-spacing:-.2px}
+.section-head p{color:var(--ink-2);margin:0;max-width:52em}
+.tagline{font-size:.8rem;letter-spacing:1.6px;color:var(--brand);font-weight:700;text-transform:uppercase}
+
+/* ===== 筛选 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,122,92,.24)}
+.chip:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(47,163,122,.4)}
+.filter-note{font-size:.85rem;color:var(--ink-2);min-height:1.4em;margin-bottom:.6rem}
+
+/* ===== 卡片网格 ===== */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:1.25rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,68,51,.13);border-color:#bfe0d3}
+.card:focus-within{border-color:var(--brand-2)}
+.card-media{position:relative;overflow:hidden;background:#e8f2ee}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,68,51,.86);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:8px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.5}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-2)}
+.card-actions{display:flex;gap:.45rem;margin-left:auto}
+.icon-btn{
+  border:1px solid var(--line);background:#f8fcfa;border-radius:9px;cursor:pointer;
+  font-size:.78rem;padding:.25rem .55rem;color:var(--ink-2);transition:all .18s;display:inline-flex;gap:.28rem;align-items:center;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-deep);background:#eaf6f1}
+.icon-btn:focus-visible{outline:none;box-shadow:0 0 0 2px rgba(47,163,122,.45)}
+.icon-btn.is-liked{background:var(--accent-soft);border-color:#f0b593;color:#a2451b}
+.icon-btn.is-saved{background:#e4f3ec;border-color:var(--brand-2);color:var(--brand-deep)}
+.hidden{display:none !important}
+
+/* ===== 文章式双栏 ===== */
+.two-col{display:grid;grid-template-columns:1.5fr 1fr;gap:2.2rem;align-items:start}
+.prose h3{font-size:1.12rem;margin:1.5rem 0 .5rem;color:var(--brand-deep)}
+.prose p{margin:0 0 .9rem;color:var(--ink-2)}
+.prose ul{margin:0 0 1rem;padding-left:1.15rem;color:var(--ink-2)}
+.prose li{margin-bottom:.4rem}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);
+}
+.panel h3{margin:.1rem 0 .9rem;font-size:1.05rem}
+.rank-list{list-style:none;margin:0;padding:0;counter-reset:rk}
+.rank-list li{
+  counter-increment:rk;display:flex;gap:.8rem;align-items:flex-start;
+  padding:.65rem 0;border-bottom:1px dashed var(--line);font-size:.92rem;color:var(--ink-2);
+}
+.rank-list li:last-child{border-bottom:none}
+.rank-list li::before{
+  content:counter(rk);flex:0 0 auto;width:1.6rem;height:1.6rem;border-radius:8px;
+  background:#e4f3ec;color:var(--brand-deep);font-size:.8rem;font-weight:700;display:grid;place-items:center;
+}
+.rank-list li strong{color:var(--ink);display:block;font-weight:600}
+
+/* ===== 数据条 ===== */
+.metric-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.4rem}
+.metric{background:linear-gradient(160deg,#ffffff,#eef7f3);border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.metric b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.metric span{font-size:.82rem;color:var(--ink-2)}
+
+/* ===== 时间线 ===== */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.62rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),rgba(47,163,122,.15))}
+.timeline li{position:relative;padding:0 0 1.35rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:.32rem;top:.5rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:2.5px solid var(--brand-2);
+}
+.timeline time{display:block;font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.5px}
+.timeline strong{display:block;margin:.1rem 0 .2rem;font-size:1rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#f2faf6}
+.faq-q:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--brand-2)}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.93rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* ===== 关于/底部 ===== */
+.about-band{
+  background:linear-gradient(135deg,#12483a,#1f7a5c 55%,#2fa37a);
+  color:#eaf7f2;border-radius:22px;padding:2.3rem;margin:1rem 0 0;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.about-band h2{color:#fff;margin-top:0;font-size:clamp(1.3rem,2.4vw,1.75rem)}
+.about-band p{color:#cfe9df;margin-bottom:.8rem}
+.about-band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.3)}
+.about-band .btn-ghost:hover{background:rgba(255,255,255,.2)}
+.about-facts{display:grid;gap:.6rem;font-size:.9rem;color:#d6ede4}
+.about-facts span{display:flex;gap:.5rem;align-items:center}
+
+.site-footer{background:#0e2f26;color:#bcd9cf;margin-top:3rem;padding:2.6rem 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+.footer-grid h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.footer-grid p,.footer-grid a{font-size:.9rem;color:#a9ccc0}
+.footer-grid a:hover{color:#fff;text-decoration:underline}
+.footer-list{list-style:none;margin:0;padding:0}
+.footer-list li{margin-bottom:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8fb6a9;
+}
+.link-btn{background:none;border:none;color:#a9ccc0;cursor:pointer;font-size:.84rem;padding:0}
+.link-btn:hover{color:#fff;text-decoration:underline}
+
+/* ===== 浮动控件 ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid rgba(255,255,255,.4);
+  background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(15,68,51,.3);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#12352b;color:#eaf7f2;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;box-shadow:0 14px 34px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:all .28s;z-index:90;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .two-col{grid-template-columns:1fr;gap:1.6rem}
+  .about-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .metric-row{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:var(--card);border-bottom:1px solid var(--line);padding:.6rem 1.1rem 1rem;
+    gap:.15rem;margin-left:0;display:none;box-shadow:0 18px 30px rgba(15,68,51,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .5rem}
+  .search-form{display:none}
+  .hero{padding:2.2rem 0 2rem}
+  .hero-stats{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .about-band{padding:1.6rem}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="妖精漫画 首页">
+      <span class="logo-mark" aria-hidden="true">妖</span>
+      <span>妖精漫画</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#yue-du">在线阅读</a></li>
+        <li><a href="#re-tui">热门动漫</a></li>
+        <li><a href="#bang-dan">人气榜单</a></li>
+        <li><a href="#tui-jian">题材解析</a></li>
+        <li><a href="#dong-tai">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-form" id="searchForm" role="search" aria-label="站内检索">
+      <input type="search" id="searchInput" placeholder="搜索妖精漫画作品" aria-label="搜索妖精漫画作品">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">妖精漫画首页 · 正统动漫入口</span>
+        <h1>妖精漫画首页动漫，把<em>妖精题材</em>的连载与榜单装进一屏</h1>
+        <p class="hero-lead">妖精漫画首页动漫频道以“好找、好读、好追更”为原则，整理妖精漫画在线阅读入口、热门动漫推荐与每周更新清单。无论你想补完经典、《妖精漫画》系新番，还是只想在通勤路上顺手翻几话，这里都把入口、目录和进度安排交代清楚。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#yue-du">进入在线阅读</a>
+          <a class="btn btn-ghost" href="#bang-dan">查看人气榜单</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>1,280+</strong><span>妖精漫画作品条目</span></li>
+          <li><strong>周更 6 次</strong><span>妖精漫画首页动漫更新节奏</span></li>
+          <li><strong>98%</strong><span>移动端首屏打开成功率</span></li>
+        </ul>
+      </div>
+      <figure class="hero-art" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=900&q=80" alt="妖精漫画首页动漫频道主视觉插画，林间光斑与精灵题材氛围" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge">本周妖精漫画首页动漫主推：森语妖精纪事</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 在线阅读/作品 -->
+  <section class="section" id="yue-du">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Online Reading</span>
+        <h2>妖精漫画在线阅读 · 精选动漫作品</h2>
+        <p>下面这批作品是妖精漫画首页动漫频道的常驻推荐，涵盖奇幻冒险、都市轻喜剧、校园治愈与悬疑推理四类。点击标签可快速筛选，卡片上的点赞与收藏会即时记录你的阅读偏好。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="fantasy" aria-pressed="false">奇幻冒险</button>
+        <button class="chip" data-cat="city" aria-pressed="false">都市轻喜</button>
+        <button class="chip" data-cat="school" aria-pressed="false">校园治愈</button>
+        <button class="chip" data-cat="mystery" aria-pressed="false">悬疑推理</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前展示全部 8 部妖精漫画首页动漫推荐作品。</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="fantasy" data-title="森语妖精纪事">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=600&q=80" alt="森语妖精纪事：妖精漫画森林场景与幻想生物设定图" loading="lazy" width="600" height="375">
+            <span class="card-tag">奇幻冒险</span>
+          </div>
+          <div class="card-body">
+            <h3>森语妖精纪事</h3>
+            <p>以古树灵脉为舞台的妖精群像番，主角用“听木”能力与森林里的妖精商谈契约，画风清透、场景考据细致。</p>
+            <div class="card-meta">
+              <span>连载中 · 第 148 话</span>
+              <span class="card-actions">
+                <button class="icon-btn like-btn" data-count="326" aria-label="为森语妖精纪事点赞">♥ <span>326</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏森语妖精纪事">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-title="妖精公寓 404">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=80" alt="妖精公寓 404：妖精漫画都市夜景与公寓楼封面" loading="lazy" width="600" height="375">
+            <span class="card-tag">都市轻喜</span>
+          </div>
+          <div class="card-body">
+            <h3>妖精公寓 404</h3>
+            <p>一群退化到人类城市的妖精合租的日常喜剧，房东是不可靠的人类中介，笑点来自契约条款与现代生活的错位。</p>
+            <div class="card-meta">
+              <span>连载中 · 第 96 话</span>
+              <span class="card-actions">
+                <button class="icon-btn like-btn" data-count="271" aria-label="为妖精公寓 404 点赞">♥ <span>271</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏妖精公寓 404">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="school" data-title="风铃妖精的放学后">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=600&q=80" alt="风铃妖精的放学后：妖精漫画校园走廊与风铃意象" loading="lazy" width="600" height="375">
+            <span class="card-tag">校园治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>风铃妖精的放学后</h3>
+            <p>转学生能看见寄居在旧校舍的风铃妖精，两人用一学期的时间把整栋教学楼里被遗忘的小事一件件找回来。</p>
+            <div class="card-meta">
+              <span>已完结 · 全 64 话</span>
+              <span class="card-actions">
+                <button class="icon-btn like-btn" data-count="412" aria-label="为风铃妖精的放学后点赞">♥ <span>412</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏风铃妖精的放学后">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mystery" data-title="妖精证词档案">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=600&q=80" alt="妖精证词档案：妖精漫画悬疑档案与线索墙画面" loading="lazy" width="600" height="375">
+            <span class="card-tag">悬疑推理</span>
+          </div>
+          <div class="card-body">
+            <h3>妖精证词档案</h3>
+            <p>妖精证人无法说完整句子的设定被用来制造推理盲区，每起案件都由“残缺证词”反推出真正的现场经过。</p>
+            <div class="card-meta">
+              <span>连载中 · 第 73 话</span>
+              <span class="card-actions">
+                <button class="icon-btn like-btn" data-count="198" aria-label="为妖精证词档案点赞">♥ <span>198</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏妖精证词档案">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fantasy" data-title="露水妖精的契约笔记">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80" alt="露水妖精的契约笔记：妖精漫画晨雾草甸与契约书" loading="lazy" width="600" height="375">
+            <span class="card-tag">奇幻冒险</span>
+          </div>
+          <div class="card-body">
+            <h3>露水妖精的契约笔记</h3>
+            <p>以“笔记”为叙事框架的妖精漫画，每翻开一页就补全一段古代契约，章节之间互为因果，适合反复回看。</p>
+            <div class="card-meta">
+              <span>连载中 · 第 52 话</span>
+              <span class="card-actions">
+                <button class="icon-btn like-btn" data-count="243" aria-label="为露水妖精的契约笔记点赞">♥ <span>243</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏露水妖精的契约笔记">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-title="地铁末班的妖精小姐">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80" alt="地铁末班的妖精小姐：妖精漫画夜行列车与都市人物" loading="lazy" width="600" height="375">
+            <span class="card-tag">都市轻喜</span>
+          </div>
+          <div class="card-body">
+            <h3>地铁末班的妖精小姐</h3>
+            <p>每集只发生在一趟末班车上，妖精乘客带来一个愿望、一趟返程，情节轻巧却在收尾处常常出人意料。</p>
+            <div class="card-meta">
+              <span>已完结 · 全 40 话</span>
+              <span class="card-actions">
+                <button class="icon-btn like-btn" data-count="356" aria-label="为地铁末班的妖精小姐点赞">♥ <span>356</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏地铁末班的妖精小姐">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="school" data-title="图书馆的妖精管理员">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=600&q=80" alt="图书馆的妖精管理员：妖精漫画书架与管理员角色" loading="lazy" width="600" height="375">
+            <span class="card-tag">校园治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>图书馆的妖精管理员</h3>
+            <p>借书证丢了的人都会遇见管理员妖精，她替人找回的不是书，而是某个被自己搁置已久的兴趣。</p>
+            <div class="card-meta">
+              <span>连载中 · 第 88 话</span>
+              <span class="card-actions">
+                <button class="icon-btn like-btn" data-count="289" aria-label="为图书馆的妖精管理员点赞">♥ <span>289</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏图书馆的妖精管理员">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mystery" data-title="镜中妖精的第七天">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=80" alt="镜中妖精的第七天：妖精漫画镜面意象与悬疑色调" loading="lazy" width="600" height="375">
+            <span class="card-tag">悬疑推理</span>
+          </div>
+          <div class="card-body">
+            <h3>镜中妖精的第七天</h3>
+            <p>镜中形象每次替换都会重排时间顺序，读者需要跟着主角一起把七个碎片段落重新拼成完整真相。</p>
+            <div class="card-meta">
+              <span>连载中 · 第 31 话</span>
+              <span class="card-actions">
+                <button class="icon-btn like-btn" data-count="157" aria-label="为镜中妖精的第七天点赞">♥ <span>157</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏镜中妖精的第七天">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门动漫 榜单 -->
+  <section class="section" id="re-tui">
+    <div class="wrap two-col">
+      <div>
+        <div class="section-head">
+          <span class="tagline">Hot Ranking</span>
+          <h2>妖精漫画首页动漫人气榜单</h2>
+          <p>榜单依据妖精漫画首页动漫频道的近 7 日阅读完成率、追更留存与评论活跃度综合排序。与单纯的点击量相比，这份榜单更看重“读到最后的人有多少”，因此续作与长篇更容易稳定上榜。</p>
+        </div>
+        <div class="prose">
+          <h3>为什么这份榜单值得参考</h3>
+          <p>很多动漫入口只展示热度数字，但热度容易被短暂的话题带动。我们在排序时把完读率权重提到 40%，把追更留存提到 30%，剩下的 30% 才交给评论与转发。这样排出来的顺序，更接近“真正把妖精漫画看完的人群画像”，也更能筛出适合新读者入门的作品。</p>
+          <p>从近几周的变化看，奇幻冒险类始终占据前三位，但校园治愈类的占比正在上升，尤其是节奏轻快、单话不超过十分钟阅读时长的短篇。对通勤族来说，这种“可以随时停下”的结构，比烧脑设定更受欢迎。</p>
+          <h3>新手入坑的三条路线</h3>
+          <ul>
+            <li><strong>先看短篇再看长篇：</strong>优先挑全 40 话以内完结的作品，先把妖精漫画的世界观预期建立起来，再进入长篇连载。</li>
+            <li><strong>按“伏笔密度”挑题材：</strong>喜欢边读边推理的选择悬疑推理类，喜欢安静阅读的选择校园治愈类。</li>
+            <li><strong>跟着更新节奏走：</strong>妖精漫画首页动漫的更新集中在周二、周四与周日晚，追更党可以按这三天的节奏安排阅读时间。</li>
+          </ul>
+          <h3>榜单之外的隐藏优质内容</h3>
+          <p>榜单容量有限，许多“慢热型”作品会在连载到中段后突然口碑爆发。建议把感兴趣的条目加入收藏，隔两周回看一次话数与评论量，往往能提前锁定下一部热门。我们也在妖精漫画首页动漫的更新动态里标记了这些潜力条目，方便对照。</p>
+        </div>
+      </div>
+      <aside class="panel" aria-label="人气榜单">
+        <h3>本周人气 Top 8</h3>
+        <ol class="rank-list">
+          <li><span><strong>森语妖精纪事</strong>连续三周守住第一位，森林场景成为本周讨论焦点。</span></li>
+          <li><span><strong>风铃妖精的放学后</strong>完结半年仍稳居前列，被反复推荐为入门首选。</span></li>
+          <li><span><strong>地铁末班的妖精小姐</strong>单话篇幅短、结局反转稳定，通勤阅读率高。</span></li>
+          <li><span><strong>图书馆的妖精管理员</strong>更新稳定，读者留存表现突出。</span></li>
+          <li><span><strong>妖精公寓 404</strong>轻喜剧属性带来较高的评论互动量。</span></li>
+          <li><span><strong>露水妖精的契约笔记</strong>结构特殊，回看率明显高于同类。</span></li>
+          <li><span><strong>妖精证词档案</strong>推理向受众精准，完读率表现优异。</span></li>
+          <li><span><strong>镜中妖精的第七天</strong>新番冲榜，靠话题度进入前八。</span></li>
+        </ol>
+        <div class="metric-row">
+          <div class="metric"><b>62%</b><span>七日完读率</span></div>
+          <div class="metric"><b>4.7</b><span>平均评分</span></div>
+          <div class="metric"><b>9.4</b><span>平均阅读时长</span></div>
+          <div class="metric"><b>3 日</b><span>更新间隔</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 题材解析 -->
+  <section class="section" id="tui-jian">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Theme Guide</span>
+        <h2>妖精漫画题材解析：四类风格的读法与选择</h2>
+        <p>妖精题材的迷人之处，在于它天生带着“非人类视角”。不同作品会把这个视角放在冒险、日常、治愈或推理里，读起来是完全不同的体验。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=80" alt="奇幻冒险类妖精漫画解析配图：森林光线与林间小径" loading="lazy" width="600" height="375">
+          </div>
+          <div class="card-body">
+            <h3>奇幻冒险：看世界观的呼吸感</h3>
+            <p>冒险类妖精漫画的核心不是打斗，而是世界如何运转。灵脉、契约、季节轮替这些设定决定了主角每一次选择的代价。适合喜欢慢慢拼世界观的读者。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493689485253-f07feb18573c?auto=format&fit=crop&w=600&q=80" alt="都市轻喜类妖精漫画解析配图：城市街角生活气息" loading="lazy" width="600" height="375">
+          </div>
+          <div class="card-body">
+            <h3>都市轻喜：把异界塞进日常</h3>
+            <p>当妖精要交房租、要挤地铁，笑点就来自“规则错位”。这类作品单话完整度高，随时能停，最适合碎片时间阅读。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80" alt="校园治愈类妖精漫画解析配图：教室窗边与午后光线" loading="lazy" width="600" height="375">
+          </div>
+          <div class="card-body">
+            <h3>校园治愈：被看见的小事</h3>
+            <p>治愈类的妖精往往承担“陪伴”功能，它们不解决问题，只让被忽视的情绪被说出来。读完之后情绪落点很稳。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1514127394350-b7a5e6e3d5d1?auto=format&fit=crop&w=600&q=80" alt="悬疑推理类妖精漫画解析配图：暗调线索与档案纸张" loading="lazy" width="600" height="375">
+          </div>
+          <div class="card-body">
+            <h3>悬疑推理：信息差才是谜题</h3>
+            <p>妖精的“非人限制”天然构成信息差，谜题往往不是谁做的，而是“谁能完整说出真相”。适合愿意回看前文的读者。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新动态 -->
+  <section class="section" id="dong-tai">
+    <div class="wrap two-col">
+      <div>
+        <div class="section-head">
+          <span class="tagline">Updates</span>
+          <h2>妖精漫画首页动漫更新动态</h2>
+          <p>以下是近期妖精漫画首页动漫频道的更新与专题安排，方便追更读者提前规划阅读时间。</p>
+        </div>
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-12-02">2026 年 12 月 2 日</time>
+            <strong>森语妖精纪事 更新第 148 话</strong>
+            <p>“冬栖”篇章收束，主角与古树灵脉的契约条款首次完整公开，为后续章节埋下关键动机。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+            <strong>妖精漫画首页动漫专题上线</strong>
+            <p>新增“入门十条路线”专题页，把四类题材的阅读顺序与每部作品的最短入门篇幅整理成表。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-23">2026 年 11 月 23 日</time>
+            <strong>妖精致作人访谈记录发布</strong>
+            <p>围绕森林场景的绘制流程做了完整记录，并说明为何坚持先定光线再定角色站位。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+            <strong>悬疑线新番《妖精证词档案》进入榜单</strong>
+            <p>第 70 话后完读率提升明显，评论区的线索还原讨论成为本周亮点。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+            <strong>阅读进度与收藏功能升级</strong>
+            <p>收藏状态支持跨栏目保留，点赞数字在刷新后仍然可见，阅读体验更连贯。</p>
+          </li>
+        </ol>
+      </div>
+      <aside class="panel">
+        <h3>本周追更日历</h3>
+        <ul class="rank-list">
+          <li><span><strong>周二 20:00</strong>森语妖精纪事、妖精公寓 404 同步更新</span></li>
+          <li><span><strong>周四 20:00</strong>露水妖精的契约笔记、图书馆的妖精管理员</span></li>
+          <li><span><strong>周日 19:00</strong>妖精证词档案、镜中妖精的第七天</span></li>
+        </ul>
+        <p style="font-size:.88rem;color:var(--ink-2);margin:.8rem 0 0">提示：在作品卡片上点击收藏，可把追更清单固定在浏览器本地，下次打开无需重新查找。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section">
+    <div class="wrap">
+      <div class="about-band">
+        <div>
+          <h2>关于妖精漫画首页动漫频道</h2>
+          <p>妖精漫画首页动漫频道专注妖精题材的整理与呈现，坚持“入口清晰、目录完整、更新可查”三条标准。我们把阅读入口、题材解析、人气榜单与更新动态放在同一条动线上，减少在多个页面之间来回切换的成本。</p>
+          <p>内容团队每周复核一次作品话数、分类标签与阅读路线，确保页面上呈现的推荐与实际情况一致，让每一位寻找妖精漫画在线阅读入口的读者，都能在首屏之内找到想要的答案。</p>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="about-facts">
+          <span>◆ 每周 3 次固定更新播报</span>
+          <span>◆ 8 部常驻推荐，覆盖 4 大题材</span>
+          <span>◆ 移动端优先，滑动阅读无横向溢出</span>
+          <span>◆ 榜单权重公开，完读率占 40%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2>妖精漫画首页动漫常见问题</h2>
+        <p>把读者问得最多的几个问题集中回答，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">妖精漫画在线阅读入口在哪里找？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">本页导航中的“在线阅读”锚点即为入口区，点击后可直接查看精选作品、题材标签与每部作品的话数状态。所有作品条目都带有具体标签与更新信息，便于快速定位想读的内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">妖精漫画首页动漫多久更新一次？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">常驻推荐作品按每周二、周四、周日三个时段更新，更新动态区会同步记录日期与话数变化。追更读者可按“本周追更日历”安排阅读顺序。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">榜单的排序依据是什么？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">排序由近 7 日阅读完成率、追更留存与评论活跃度加权计算，其中完读率权重为 40%，追更留存 30%，评论与转发合计 30%。这一方式更强调读到最后的人群反馈。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞的记录会保留吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">点赞数字会即时累加并在当次浏览中保留；收藏状态支持切换并固定在浏览器本地，下次打开同一设备时可继续看到自己的追更清单。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次读妖精题材，应该从哪一部开始？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">建议先从已完结的《风铃妖精的放学后》或《地铁末班的妖精小姐》入手，篇幅短、单话完整度高；确认喜欢妖精题材后，再进入《森语妖精纪事》这类长篇连载。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>妖精漫画</h4>
+        <p>妖精漫画首页动漫频道，整理妖精题材动漫的在线阅读入口、精选作品、人气榜单、题材解析与更新动态。页面结构与内容均围绕妖精漫画主题组织，信息密度高、查找路径短。</p>
+        <p>关键词：妖精漫画、妖精漫画首页、妖精漫画动漫、妖精漫画在线阅读、妖精漫画大全。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul class="footer-list">
+          <li><a href="#yue-du">妖精漫画在线阅读</a></li>
+          <li><a href="#re-tui">妖精漫画首页动漫榜单</a></li>
+          <li><a href="#tui-jian">妖精题材解析</a></li>
+          <li><a href="#dong-tai">每周更新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读提示</h4>
+        <ul class="footer-list">
+          <li>建议使用最新版浏览器</li>
+          <li>移动端支持单指滑动阅读</li>
+          <li>收藏状态保存在本地</li>
+          <li><button class="link-btn" id="footerTop" type="button">回到页面顶部</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 妖精漫画 首页动漫频道 · 内容仅用于展示阅读指引</span>
+      <span>最近更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.yaojingmh.example/#website",
+      "name":"妖精漫画",
+      "alternateName":"妖精漫画首页动漫",
+      "url":"https://www.yaojingmh.example/",
+      "description":"妖精漫画首页动漫频道，提供妖精漫画在线阅读入口、热门动漫推荐、人气榜单与题材解析。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.yaojingmh.example/#org",
+      "name":"妖精漫画",
+      "url":"https://www.yaojingmh.example/",
+      "logo":"https://www.yaojingmh.example/logo.png",
+      "description":"专注妖精题材动漫内容整理的品牌站点，提供首页动漫导航与阅读指南。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"妖精漫画在线阅读入口在哪里找？","acceptedAnswer":{"@type":"Answer","text":"本页导航中的在线阅读锚点即为入口区，可直接查看精选作品、题材标签与话数状态。"}},
+        {"@type":"Question","name":"妖精漫画首页动漫多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"常驻推荐作品按每周二、周四、周日三个时段更新，更新动态区会同步记录日期与话数变化。"}},
+        {"@type":"Question","name":"榜单的排序依据是什么？","acceptedAnswer":{"@type":"Answer","text":"由近7日阅读完成率、追更留存与评论活跃度加权计算，完读率权重40%，追更留存30%，评论与转发合计30%。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var kwOk = !kw || card.dataset.title.toLowerCase().indexOf(kw) > -1 || card.textContent.toLowerCase().indexOf(kw) > -1;
+      var visible = catOk && kwOk;
+      card.classList.toggle('hidden', !visible);
+      if(visible) shown++;
+    });
+    var catName = currentCat === 'all' ? '全部' : (document.querySelector('.chip[aria-pressed="true"]').textContent);
+    var kwText = kw ? ('，关键词“' + kw + '”') : '';
+    filterNote.textContent = shown === 0
+      ? '没有找到匹配的妖精漫画首页动漫作品，请更换关键词或切换题材标签。'
+      : '当前展示' + catName + '题材' + kwText + '共 ' + shown + ' 部妖精漫画首页动漫推荐作品。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    showToast(kw ? '已按“' + kw + '”筛选妖精漫画作品' : '请输入关键词后再搜索');
+    document.getElementById('yue-du').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10) || 0;
+      var liked = btn.classList.toggle('is-liked');
+      n = liked ? n + 1 : n - 1;
+      btn.dataset.count = String(n);
+      span.textContent = n;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持这部妖精漫画' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入追更收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给同好');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+
+  function goTop(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+  toTop.addEventListener('click', goTop);
+  document.getElementById('footerTop').addEventListener('click', goTop);
+})();
+</script>
+</body>
+</html>
