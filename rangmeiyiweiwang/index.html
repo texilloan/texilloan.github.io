@@ -1,0 +1,995 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>网红主播_网红主播培训孵化_网红主播直播电商运营</title>
+<meta name="description" content="星聚传媒是聚焦网红主播孵化与直播电商运营的品牌机构，提供网红主播培训、账号运营、选品供应链与直播基地服务，助力新人主播快速成长为带货达人。">
+<meta name="keywords" content="网红主播,网红主播培训,网红主播孵化,直播电商,带货主播,主播培训">
+<link rel="canonical" href="https://www.xingju-media.example/">
+<meta property="og:title" content="网红主播_网红主播培训孵化_网红主播直播电商运营">
+<meta property="og:description" content="网红主播孵化与直播电商运营，从零基础到带货达人的完整成长路径。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#ff4d8d;
+  --brand-3:#12c2a8;
+  --ink:#16182b;
+  --ink-2:#3a3f57;
+  --muted:#6b7089;
+  --line:#e6e8f2;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(22,24,43,.08);
+  --shadow-hover:0 18px 44px rgba(91,61,245,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(92%,var(--maxw));margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.25rem;letter-spacing:.5px;
+  color:var(--ink);
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(91,61,245,.35);
+}
+.logo span.tag{font-size:.7rem;font-weight:600;color:var(--brand);letter-spacing:2px;display:block;line-height:1}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(91,61,245,.08);color:var(--brand)}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.header-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff!important;padding:.55rem 1.1rem;border-radius:999px;font-weight:600;
+  box-shadow:0 8px 20px rgba(91,61,245,.28);
+}
+.header-cta:hover{filter:brightness(1.06);background:linear-gradient(135deg,var(--brand),var(--brand-2))!important;color:#fff!important}
+.menu-btn{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;align-items:center;justify-content:center;
+}
+.menu-btn span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.menu-btn span::before,.menu-btn span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);
+}
+.menu-btn span::before{top:-6px}
+.menu-btn span::after{top:6px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 80% -10%,rgba(255,77,141,.18),transparent 60%),
+    radial-gradient(900px 500px at 0% 0%,rgba(91,61,245,.20),transparent 55%),
+    linear-gradient(180deg,#ffffff,#f0f1fb);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.pill{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .9rem;font-size:.82rem;color:var(--muted);box-shadow:var(--shadow);
+}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--brand-3);display:block}
+h1{
+  font-size:clamp(1.85rem,4.6vw,3.1rem);line-height:1.22;margin:1rem 0 .8rem;
+  letter-spacing:-.5px;
+}
+h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.6vw,1.1rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.8rem 1.6rem;font-weight:600;font-size:.98rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 12px 26px rgba(91,61,245,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 34px rgba(91,61,245,.38)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(91,61,245,.45);outline-offset:2px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;
+  box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.4rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--muted)}
+.hero-card{
+  position:relative;background:#fff;border-radius:24px;padding:.7rem;
+  box-shadow:0 24px 60px rgba(22,24,43,.16);transform:rotate(-1.2deg);
+}
+.hero-card img{border-radius:18px;aspect-ratio:4/3.2;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:26px;background:#fff;border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  display:flex;align-items:center;gap:.6rem;font-size:.82rem;font-weight:600;
+}
+.hero-badge b{color:var(--brand-2)}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4rem) 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--brand);background:rgba(91,61,245,.08);padding:.28rem .7rem;border-radius:999px;
+}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:.7rem 0 .6rem;line-height:1.3}
+h3{font-size:1.12rem;margin:0 0 .5rem}
+.sec-head p{color:var(--muted);margin:0}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:rgba(91,61,245,.35)}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(91,61,245,.14),rgba(255,77,141,.14));
+  font-size:1.3rem;margin-bottom:.9rem;
+}
+.card p{color:var(--muted);font-size:.94rem;margin:.3rem 0 0}
+.card .meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.9rem}
+.tag{font-size:.74rem;background:#f1f2fb;color:var(--ink-2);padding:.22rem .6rem;border-radius:999px}
+.tag.hot{background:rgba(255,77,141,.12);color:#d92e6b}
+
+/* filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:.9rem 1rem;
+  box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.chip.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:0 8px 18px rgba(91,61,245,.28)}
+.searchbox{position:relative;display:flex;align-items:center;min-width:min(100%,260px)}
+.searchbox input{
+  width:100%;padding:.62rem 1rem .62rem 2.3rem;border-radius:999px;
+  border:1px solid var(--line);background:#fafbff;font-size:.9rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.searchbox input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(91,61,245,.14)}
+.searchbox::before{content:"🔍";position:absolute;left:.85rem;font-size:.85rem;opacity:.6}
+.empty{display:none;text-align:center;color:var(--muted);padding:2rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:16px}
+.empty.show{display:block}
+
+/* talent cards */
+.talent{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+  display:flex;flex-direction:column;
+}
+.talent:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.talent .thumb{position:relative;overflow:hidden}
+.talent .thumb img{aspect-ratio:4/3;object-fit:cover;transition:transform .4s}
+.talent:hover .thumb img{transform:scale(1.05)}
+.talent .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(22,24,43,.72);color:#fff;
+  font-size:.74rem;padding:.25rem .6rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+.talent-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.talent-body h3{margin:0;font-size:1.05rem}
+.talent-body .role{font-size:.82rem;color:var(--brand);font-weight:600}
+.talent-body p{color:var(--muted);font-size:.9rem;margin:0}
+.talent-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  padding:.8rem 1.1rem;border-top:1px solid var(--line);background:#fbfbff;
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.36rem .8rem;font-size:.85rem;color:var(--ink-2);
+  transition:.18s;
+}
+.like-btn:hover{border-color:var(--brand-2);color:#d92e6b}
+.like-btn.liked{background:rgba(255,77,141,.12);border-color:rgba(255,77,141,.5);color:#d92e6b}
+.like-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.fav-btn{
+  background:none;border:none;font-size:1.05rem;color:#c3c7db;
+  transition:transform .18s,color .18s;padding:.2rem;
+}
+.fav-btn:hover{transform:scale(1.15);color:var(--brand-2)}
+.fav-btn.active{color:#f5b301}
+.fav-btn:focus-visible{outline:2px solid var(--brand);border-radius:50%;outline-offset:2px}
+
+/* timeline */
+.timeline{position:relative;display:grid;gap:1.2rem}
+.timeline::before{
+  content:"";position:absolute;left:19px;top:8px;bottom:8px;width:2px;
+  background:linear-gradient(180deg,var(--brand),var(--brand-2),var(--brand-3));
+  opacity:.35;
+}
+.tl-item{
+  display:grid;grid-template-columns:44px 1fr;gap:1rem;align-items:start;
+}
+.tl-dot{
+  width:40px;height:40px;border-radius:50%;background:#fff;border:2px solid var(--brand);
+  display:grid;place-items:center;font-weight:800;color:var(--brand);font-size:.9rem;
+  box-shadow:0 6px 16px rgba(91,61,245,.18);z-index:1;
+}
+.tl-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;box-shadow:var(--shadow);transition:.2s}
+.tl-card:hover{border-color:rgba(91,61,245,.35);transform:translateX(4px)}
+.tl-card p{margin:.3rem 0 0;color:var(--muted);font-size:.93rem}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:22px;box-shadow:0 22px 54px rgba(22,24,43,.15);aspect-ratio:5/4;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.75rem}
+.checklist li{display:flex;gap:.7rem;align-items:flex-start;font-size:.96rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:0 0 24px;height:24px;border-radius:8px;display:grid;place-items:center;
+  background:rgba(18,194,168,.14);color:#0e9c87;font-weight:800;font-size:.8rem;margin-top:.15rem;
+}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .plus{font-size:1.2rem;color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:420px}
+
+/* quote band */
+.band{
+  background:linear-gradient(135deg,#241a5e,#5b3df5 55%,#ff4d8d);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 26px 60px rgba(91,61,245,.35);
+}
+.band h2{margin:0 0 .6rem;color:#fff}
+.band p{color:rgba(255,255,255,.85);margin:0}
+.band .btn-light{background:#fff;color:var(--brand);font-weight:700}
+.band .btn-light:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,.2)}
+.band-actions{display:flex;flex-direction:column;gap:.8rem}
+
+/* footer */
+.site-footer{background:#14162a;color:#c9cde3;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer a{color:#c9cde3;font-size:.9rem;display:block;padding:.22rem 0;transition:color .18s}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.88rem;color:#9aa0bd;margin:.5rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8a90b0;
+}
+.mini-links{display:flex;gap:1rem;flex-wrap:wrap}
+.mini-links a{font-size:.82rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16182b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 14px 34px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;display:flex;align-items:center;gap:.5rem;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);
+  display:grid;place-items:center;font-size:1rem;color:var(--brand);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand);color:#fff}
+.to-top:focus-visible{outline:3px solid rgba(91,61,245,.45);outline-offset:2px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{transform:none}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .split.rev .split-media{order:-1}
+}
+@media (max-width:768px){
+  .menu-btn{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.8rem 1rem 1.1rem;display:none;box-shadow:0 18px 34px rgba(22,24,43,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.7rem .8rem}
+  .header-cta{text-align:center;margin-top:.4rem}
+  .stats{grid-template-columns:1fr}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .searchbox{min-width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .band{padding:1.6rem}
+  .hero-card img{aspect-ratio:4/3}
+  .hero-badge{left:50%;transform:translateX(-50%);bottom:-18px}
+  .hero{padding-bottom:3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="网红主播 星聚传媒 首页">
+      <span class="logo-mark">网</span>
+      <span><span class="tag">STAR LIVE</span>网红主播</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#services">孵化服务</a>
+      <a href="#talents">主播阵容</a>
+      <a href="#roadmap">成长路径</a>
+      <a href="#base">直播基地</a>
+      <a href="#faq">常见问题</a>
+      <a class="header-cta" href="#contact">预约试播</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><i></i>2026年冬季主播招募季 · 全国同步开启</span>
+      <h1 id="hero-title">让每一位<em>网红主播</em>都能被看见，也能被信任</h1>
+      <p class="lead">
+        星聚传媒专注网红主播的发掘、培训与长期运营。我们以内容策划、镜头表达、选品供应链和直播间数据复盘四条主线，
+        帮助素人主播在90天内完成从开播到稳定转化的完整成长。无论你是擅长表达的说话达人、懂产品的选品型主播，
+        还是想要转型的品牌讲解员，这里都有一套可落地的成长方案。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">免费预约试播评估</a>
+        <a class="btn btn-ghost" href="#services">查看孵化服务</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>1,860+</strong><span>已签约培养的网红主播</span></div>
+        <div class="stat"><strong>32 个</strong><span>正在运营的直播基地</span></div>
+        <div class="stat"><strong>96%</strong><span>学员首月开播达成率</span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1598550880863-4e8aa3d0edb4?auto=format&fit=crop&w=900&q=70"
+           alt="网红主播在直播间对着镜头讲解产品，补光灯与专业设备环绕" width="900" height="720" loading="eager">
+      <div class="hero-badge"><span>🎙️ 今日在线</span><b>128 位主播</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="reveal">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">核心服务</span>
+      <h2>网红主播孵化，从能力到变现的全链路</h2>
+      <p>我们不做“速成话术班”，而是把网红主播的成长拆解为可训练、可衡量、可复制的模块，每个模块都配有对应的陪跑机制与考核标准。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="ico">🎯</div>
+        <h3>人设定位与内容策划</h3>
+        <p>通过形象测试、语言风格采样和赛道匹配，确定主播的差异化人设。团队会输出选题库与周更脚本，让网红主播在开播前就建立起清晰的记忆点。</p>
+        <div class="meta"><span class="tag">赛道匹配</span><span class="tag">选题库</span></div>
+      </article>
+      <article class="card">
+        <div class="ico">🎤</div>
+        <h3>镜头表达与直播间控场</h3>
+        <p>从气息、语速、停顿到眼神落点，逐项拆解讲解节奏。配合模拟直播间的反复演练，帮助新主播克服镜头焦虑与冷场尴尬，形成稳定的个人表达风格。</p>
+        <div class="meta"><span class="tag">表达训练</span><span class="tag">控场</span></div>
+      </article>
+      <article class="card">
+        <div class="ico">📦</div>
+        <h3>选品供应链支持</h3>
+        <p>提供经过质检与价格核验的货盘，覆盖美妆、食品、服饰、家居与数码五大赛道。网红主播无需自建仓库，也能拿到稳定的货源与佣金结构。</p>
+        <div class="meta"><span class="tag hot">热门货盘</span><span class="tag">质检</span></div>
+      </article>
+      <article class="card">
+        <div class="ico">📈</div>
+        <h3>直播数据复盘</h3>
+        <p>每场直播结束后输出流量、停留、互动与转化四维度报表，明确下阶段优化动作。数据团队会与主播一对一复盘，把经验沉淀为可复用的开播清单。</p>
+        <div class="meta"><span class="tag">数据报表</span><span class="tag">1v1复盘</span></div>
+      </article>
+      <article class="card">
+        <div class="ico">🤝</div>
+        <h3>商务与品牌对接</h3>
+        <p>依托长期合作的品牌资源，为主播匹配契合度高的商单与专场活动。网红主播的商单对接、脚本审核与结算流程，均由商务团队统一协助完成。</p>
+        <div class="meta"><span class="tag">品牌商单</span><span class="tag">专场活动</span></div>
+      </article>
+      <article class="card">
+        <div class="ico">🛡️</div>
+        <h3>合规与风控护航</h3>
+        <p>围绕广告用语、产品宣称与版权素材提供合规培训，协助主播规避常见风险。我们对合作品牌实行准入审核，让网红主播的长期口碑有据可依。</p>
+        <div class="meta"><span class="tag">合规培训</span><span class="tag">品牌准入</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TALENTS -->
+<section id="talents" class="reveal">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">主播阵容</span>
+      <h2>认识我们的网红主播与他们的成长故事</h2>
+      <p>下面这些主播有的来自小城市，有的曾经做过店员、教师或技术岗。点击标签筛选，或搜索关键词，看看不同赛道网红主播的成长路径。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="chips" role="group" aria-label="主播赛道筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="美妆">美妆</button>
+        <button class="chip" data-filter="食品">食品</button>
+        <button class="chip" data-filter="服饰">服饰</button>
+        <button class="chip" data-filter="家居">家居</button>
+        <button class="chip" data-filter="知识">知识</button>
+      </div>
+      <div class="searchbox">
+        <label class="sr-only" for="talentSearch">搜索网红主播</label>
+        <input id="talentSearch" type="search" placeholder="搜索主播姓名或赛道…" autocomplete="off">
+      </div>
+    </div>
+
+    <div class="grid grid-4" id="talentGrid">
+
+      <article class="talent" data-cat="美妆">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=70" alt="美妆类网红主播林知夏在化妆镜前演示底妆手法" width="600" height="450" loading="lazy">
+          <span class="badge">美妆赛道</span>
+        </div>
+        <div class="talent-body">
+          <span class="role">林知夏 · 美妆测评</span>
+          <h3>从店员到月播200小时的讲解型主播</h3>
+          <p>擅长把成分讲明白，用对比实验建立信任，直播间复购率长期保持高位。</p>
+        </div>
+        <div class="talent-foot">
+          <button class="like-btn" data-likes="1284" aria-label="为林知夏点赞">👍 <span>1284</span></button>
+          <button class="fav-btn" aria-label="收藏林知夏" aria-pressed="false">☆</button>
+        </div>
+      </article>
+
+      <article class="talent" data-cat="食品">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=600&q=70" alt="食品类网红主播周亦辰在直播间展示地方特产零食礼盒" width="600" height="450" loading="lazy">
+          <span class="badge">食品赛道</span>
+        </div>
+        <div class="talent-body">
+          <span class="role">周亦辰 · 产地直击</span>
+          <h3>用一档“产地溯源”栏目做出差异化</h3>
+          <p>坚持把镜头带到田间和工厂，让观众看见供应链，冷链品类转化表现突出。</p>
+        </div>
+        <div class="talent-foot">
+          <button class="like-btn" data-likes="976" aria-label="为周亦辰点赞">👍 <span>976</span></button>
+          <button class="fav-btn" aria-label="收藏周亦辰" aria-pressed="false">☆</button>
+        </div>
+      </article>
+
+      <article class="talent" data-cat="服饰">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=600&q=70" alt="服饰类网红主播苏念在试衣区展示当季通勤穿搭" width="600" height="450" loading="lazy">
+          <span class="badge">服饰赛道</span>
+        </div>
+        <div class="talent-body">
+          <span class="role">苏念 · 通勤穿搭</span>
+          <h3>为普通身材做“能照着穿”的搭配参考</h3>
+          <p>拒绝模特身材焦虑，按身高体重给出尺码建议，评论区口碑自然扩散。</p>
+        </div>
+        <div class="talent-foot">
+          <button class="like-btn" data-likes="1532" aria-label="为苏念点赞">👍 <span>1532</span></button>
+          <button class="fav-btn" aria-label="收藏苏念" aria-pressed="false">☆</button>
+        </div>
+      </article>
+
+      <article class="talent" data-cat="家居">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=600&q=70" alt="家居类网红主播方正正在布置好的客厅场景中讲解收纳家具" width="600" height="450" loading="lazy">
+          <span class="badge">家居赛道</span>
+        </div>
+        <div class="talent-body">
+          <span class="role">方正 · 空间改造</span>
+          <h3>把直播间做成样板间，边讲边改</h3>
+          <p>擅长用现场改造的方式呈现家居产品，让观众直观感受尺寸与收纳效果。</p>
+        </div>
+        <div class="talent-foot">
+          <button class="like-btn" data-likes="741" aria-label="为方正点赞">👍 <span>741</span></button>
+          <button class="fav-btn" aria-label="收藏方正" aria-pressed="false">☆</button>
+        </div>
+      </article>
+
+      <article class="talent" data-cat="知识">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=70" alt="知识类网红主播陈屿在书桌前对着摄像头讲解办公软件技巧" width="600" height="450" loading="lazy">
+          <span class="badge">知识赛道</span>
+        </div>
+        <div class="talent-body">
+          <span class="role">陈屿 · 效率工具</span>
+          <h3>把复杂的软件教程讲成三分钟小课</h3>
+          <p>结构清晰、节奏明快，适合边讲边带练习，知识类网红主播的典型样本。</p>
+        </div>
+        <div class="talent-foot">
+          <button class="like-btn" data-likes="1105" aria-label="为陈屿点赞">👍 <span>1105</span></button>
+          <button class="fav-btn" aria-label="收藏陈屿" aria-pressed="false">☆</button>
+        </div>
+      </article>
+
+      <article class="talent" data-cat="美妆">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=70" alt="美妆类网红主播许知微手持口红在镜头前讲解肤色适配" width="600" height="450" loading="lazy">
+          <span class="badge">美妆赛道</span>
+        </div>
+        <div class="talent-body">
+          <span class="role">许知微 · 肤色诊断</span>
+          <h3>用肤色诊断工具做出一对一选色服务</h3>
+          <p>直播前收集观众肤色问题，直播中按类型分组解答，互动密度显著提升。</p>
+        </div>
+        <div class="talent-foot">
+          <button class="like-btn" data-likes="889" aria-label="为许知微点赞">👍 <span>889</span></button>
+          <button class="fav-btn" aria-label="收藏许知微" aria-pressed="false">☆</button>
+        </div>
+      </article>
+
+      <article class="talent" data-cat="食品">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=70" alt="食品类网红主播唐宁在厨房场景中演示预制菜加热步骤" width="600" height="450" loading="lazy">
+          <span class="badge">食品赛道</span>
+        </div>
+        <div class="talent-body">
+          <span class="role">唐宁 · 快手菜</span>
+          <h3>直播炒菜不冷场，把步骤变成看点</h3>
+          <p>用“同款食材对比”串起讲解节奏，既展示产品也保留真实的厨房烟火气。</p>
+        </div>
+        <div class="talent-foot">
+          <button class="like-btn" data-likes="654" aria-label="为唐宁点赞">👍 <span>654</span></button>
+          <button class="fav-btn" aria-label="收藏唐宁" aria-pressed="false">☆</button>
+        </div>
+      </article>
+
+      <article class="talent" data-cat="服饰">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=600&q=70" alt="服饰类网红主播顾南在店铺货架前讲解面料与版型细节" width="600" height="450" loading="lazy">
+          <span class="badge">服饰赛道</span>
+        </div>
+        <div class="talent-body">
+          <span class="role">顾南 · 面料讲解</span>
+          <h3>把面料知识做成每场必看的固定环节</h3>
+          <p>从纱线到走线逐层拆解，让观众对品质有判断力，退货率控制得较好。</p>
+        </div>
+        <div class="talent-foot">
+          <button class="like-btn" data-likes="812" aria-label="为顾南点赞">👍 <span>812</span></button>
+          <button class="fav-btn" aria-label="收藏顾南" aria-pressed="false">☆</button>
+        </div>
+      </article>
+
+    </div>
+    <p class="empty" id="emptyState">暂时没有匹配到相关网红主播，换个关键词或切换赛道标签试试。</p>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap" class="reveal">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">成长路径</span>
+      <h2>90 天，网红主播的四段式成长路线</h2>
+      <p>我们把这个过程拆成四个阶段，每个阶段都有明确的训练目标、陪跑动作与阶段性检验，避免“播了很多场却不知道在进步什么”。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot">01</div>
+        <div class="tl-card">
+          <h3>第 1—15 天：定位与开播准备</h3>
+          <p>完成形象与语言风格评估，确定赛道与人设方向；搭建基础直播场景，完成设备调试与灯光布置；产出首批十期直播脚本，并在模拟间完成三次带教演练。这个阶段的目标不是成交，而是让新主播敢于在镜头前稳定说完一段完整讲解。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">02</div>
+        <div class="tl-card">
+          <h3>第 16—40 天：内容打磨与互动训练</h3>
+          <p>进入真实开播节奏，每周保持稳定场次。重点训练开场留人、产品讲解结构、互动话术与临场应答。数据团队逐场复盘停留时长与互动率，帮助主播找到自己最自然的表达状态，逐步形成可辨识的个人风格。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">03</div>
+        <div class="tl-card">
+          <h3>第 41—70 天：货盘匹配与转化提升</h3>
+          <p>根据前期的观众画像匹配合适货盘，优化讲解与促单的衔接节奏。我们鼓励主播参与选品讨论，理解价格结构、库存与售后规则，让转化建立在真实的信任之上，而不是依赖一次性的低价刺激。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">04</div>
+        <div class="tl-card">
+          <h3>第 71—90 天：专场活动与长期规划</h3>
+          <p>开始接触品牌专场与主题直播，练习跨场次的内容统筹。商务团队同步推进商单对接与合作洽谈，帮助网红主播建立稳定的收入结构与长期内容规划，并明确下一阶段的增长目标。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BASE -->
+<section id="base" class="reveal">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=900&q=70"
+             alt="网红主播孵化基地内的专业直播间，环形补光灯与绿幕背景整齐排列" width="900" height="720" loading="lazy">
+      </div>
+      <div>
+        <span class="kicker">直播基地</span>
+        <h2>把专业直播间，搬到主播身边</h2>
+        <p style="color:var(--muted)">
+          星聚传媒在全国布局了 32 个直播基地，覆盖华东、华南、西南与华北主要城市。基地提供独立直播间、设备租赁、
+          商品陈列区与复盘室，主播可按时段预约使用，也可以选择常驻合作。我们希望降低硬件门槛，
+          让更多认真做内容的网红主播把精力放在表达与选品上。
+        </p>
+        <ul class="checklist">
+          <li>独立直播间按主题布景，支持美妆、食品、服饰与家居等多种场景切换</li>
+          <li>补光、收音与推流设备一体化配置，开播前由技术同事完成调试</li>
+          <li>选品陈列区按赛道分区，方便主播现场比对与实拍</li>
+          <li>复盘室配备数据投屏，直播结束即可开展当场的结构化复盘</li>
+          <li>新主播可先使用公共练习间熟悉设备，再预约独立直播间</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSIGHT -->
+<section class="reveal" aria-labelledby="insight-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">行业观察</span>
+      <h2 id="insight-title">2026 年网红主播生态的三个变化</h2>
+      <p>内容生态在变化，主播的成长方式也在变化。以下是我们从一线开播数据中观察到的趋势，供准备入行的朋友参考。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="ico">🧭</div>
+        <h3>从拼时长转向拼内容密度</h3>
+        <p>单纯延长开播时间带来的边际收益正在下降，观众更愿意为“讲得清楚、有判断”的内容停留。能持续输出结构化讲解的网红主播，往往拥有更稳定的复购人群。</p>
+      </article>
+      <article class="card">
+        <div class="ico">🌐</div>
+        <h3>多平台分发成为常态</h3>
+        <p>同一场直播的切片与短视频会在多个平台二次分发。主播需要理解不同平台的表达习惯，把一段内容拆成适合不同场景的版本，这对内容策划能力提出了更高要求。</p>
+      </article>
+      <article class="card">
+        <div class="ico">💬</div>
+        <h3>信任比流量更重要</h3>
+        <p>观众越来越关注售后与真实体验反馈。坚持如实描述产品、主动说明适用范围的主播，短期数据未必亮眼，但长期口碑与账号稳定性明显更好。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="reveal">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">常见问题</span>
+      <h2>关于网红主播培训与合作的常见疑问</h2>
+      <p>以下问题来自招募咨询与学员反馈，点击展开查看解答。若没有找到你的问题，欢迎通过页面底部的联系方式与我们沟通。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">零基础可以做网红主播吗？ <span class="plus">+</span></button>
+        <div class="faq-a"><p>可以。我们签约的主播中，超过六成在加入前没有直播经验。培训从最基础的镜头表达与设备使用开始，前期以练习为主，不设置成交压力，按个人节奏推进即可。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">做网红主播需要自己准备设备吗？ <span class="plus">+</span></button>
+        <div class="faq-a"><p>不必。基地的练习间与独立直播间均配备补光、收音和推流设备，可按预约使用。如果希望在家开播，我们也会给出适配不同预算的设备清单与搭建建议。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">培训期间有收入吗？ <span class="plus">+</span></button>
+        <div class="faq-a"><p>进入真实开播阶段后，主播可参与机构货盘的分佣。收入取决于开播时长、内容质量与转化表现，因人而异。我们会在加入前透明说明分成规则与结算周期。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以只做内容账号，不做带货吗？ <span class="plus">+</span></button>
+        <div class="faq-a"><p>可以。我们不强制所有主播走带货路线。知识分享、生活记录、技能教学等方向同样有完整的内容策划支持，变现方式可以随账号成长阶段再行讨论。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">加入合作需要支付费用吗？ <span class="plus">+</span></button>
+        <div class="faq-a"><p>基础评估与试播不收费。部分进阶项目涉及场地、造型与专项辅导成本，会在报名前明确列出，并由主播自主决定是否参与，不存在强制消费。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="reveal" aria-labelledby="band-title">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <h2 id="band-title">把下一场直播，变成你真正的起点</h2>
+        <p>留下你的基本信息，我们会在两个工作日内安排一次免费的一对一评估，包含赛道建议、镜头表现诊断与可执行的开播计划。</p>
+      </div>
+      <div class="band-actions" id="contact">
+        <button class="btn btn-light" id="copyBtn">复制招募链接</button>
+        <a class="btn btn-ghost" href="mailto:star@xingju-media.example" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">发送邮件咨询</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>星聚传媒 · 网红主播</h4>
+        <p>专注网红主播发掘、培训与长期运营，以真实内容与稳定供应链为底座，陪伴主播走完从零到第一次专场活动的成长路径。</p>
+      </div>
+      <div>
+        <h4>服务导航</h4>
+        <a href="#services">网红主播孵化</a>
+        <a href="#talents">主播阵容</a>
+        <a href="#roadmap">90天成长路径</a>
+        <a href="#base">直播基地</a>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#contact">预约试播</a>
+        <a href="#top">回到顶部</a>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>合作邮箱：star@xingju-media.example</p>
+        <p>工作时间：周一至周六 10:00—19:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星聚传媒 · 网红主播孵化与直播电商运营</span>
+      <span class="mini-links">
+        <a href="#services">主播培训</a>
+        <a href="#talents">带货主播</a>
+        <a href="#roadmap">直播电商</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var grid = document.getElementById('talentGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.talent'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('talentSearch');
+  var empty = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    empty.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    var base = parseInt(btn.getAttribute('data-likes'), 10);
+    var label = btn.querySelector('span');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      label.textContent = liked ? (base + 1) : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.fav-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '★' : '☆';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入收藏，方便稍后查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('招募链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('招募链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    Array.prototype.forEach.call(document.querySelectorAll('.reveal'), function(el){ io.observe(el); });
+  }else{
+    Array.prototype.forEach.call(document.querySelectorAll('.reveal'), function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "星聚传媒",
+  "alternateName": "网红主播孵化平台",
+  "url": "https://www.xingju-media.example/",
+  "description": "星聚传媒专注网红主播发掘、培训与直播电商运营，提供网红主播培训、账号运营、选品供应链与直播基地服务。",
+  "foundingDate": "2019",
+  "email": "star@xingju-media.example",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN"
+  },
+  "areaServed": "中国",
+  "knowsAbout": ["网红主播", "网红主播培训", "直播电商", "带货主播", "主播孵化"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "网红主播_网红主播培训孵化_网红主播直播电商运营",
+  "url": "https://www.xingju-media.example/",
+  "inLanguage": "zh-CN",
+  "publisher": { "@type": "Organization", "name": "星聚传媒" }
+}
+</script>
+</body>
+</html>
